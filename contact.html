@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>联系我 · 孔维鑫</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">孔维鑫<span>.</span></a>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">项目</a>
+        <a href="gallery.html">照片</a>
+        <a href="contact.html" class="active">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>联系我</h1>
+        <p>欢迎通过以下方式找到我</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-row">
+            <span class="label">邮箱</span>
+            <a href="mailto:2958435518@qq.com">2958435518@qq.com</a>
+          </div>
+          <div class="contact-row">
+            <span class="label">GitHub</span>
+            <a href="https://github.com/kongweixin20071027" target="_blank" rel="noopener">github.com/kongweixin20071027</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-title">
+          <h2>留言箱</h2>
+          <p>有什么想说的，都可以留在这里。</p>
+        </div>
+        <form class="message-form" id="messageForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="你的称呼" required />
+            <input type="email" name="email" placeholder="你的邮箱（选填）" />
+          </div>
+          <textarea name="message" rows="5" placeholder="写下你想说的话…" required></textarea>
+          <button class="btn btn-primary" type="submit">发送留言</button>
+          <p class="form-note" id="formNote" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 孔维鑫 · 个人主页</p>
+      <a class="back-top" href="#">↑ 回到顶部</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
