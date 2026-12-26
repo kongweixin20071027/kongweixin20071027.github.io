@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>照片集 · 孔维鑫</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">孔维鑫<span>.</span></a>
+      <nav class="site-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">关于我</a>
+        <a href="projects.html">项目</a>
+        <a href="gallery.html" class="active">照片</a>
+        <a href="contact.html">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <h1>照片集</h1>
+        <p>风景与成长，自动轮播回放</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="slideshow" id="slideshow">
+          <div class="stage">
+            <img id="slideImg" src="assets/images/scenery01.jpg" alt="风景照片轮播" />
+            <button class="slide-arrow prev" id="prevBtn" aria-label="上一张">‹</button>
+            <button class="slide-arrow next" id="nextBtn" aria-label="下一张">›</button>
+            <div class="slide-counter" id="slideCounter">1 / 28</div>
+          </div>
+          <div class="slide-dots" id="slideDots"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 孔维鑫 · 个人主页</p>
+      <a class="back-top" href="#">↑ 回到顶部</a>
+    </div>
+  </footer>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
